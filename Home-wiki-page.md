@@ -32,8 +32,8 @@ License: [MIT](https://github.com/vovagosko1-afk/Miku-FPS-modpack/blob/main/lice
 2. Create a new instance:
    - Version: `1.21.4`
    - Loader: `Fabric`
-3. Download the latest release of the modpack from the [Releases](../../releases) tab
-4. Drag and drop the `.mrpack` / `.zip` file into the launcher  
+3. Download the latest release of the modpack from the [Releases](https://github.com/vovagosko1-afk/Miku-FPS-modpack/releases/tag/releasev1) tab
+4. Drag and drop the `.mrpack` / `.zip` file into the files of launcher  
    *(or extract the contents into the instance folder manually)*
 
 ---
@@ -62,7 +62,7 @@ They are automatically placed in the correct order.
 
 ### Plans
 
-- Upload the modpack to Modrinth
+- Upload the modpack to Modrinth and CurseForge
 - Updates for newer versions
 
 ---
