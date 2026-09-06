@@ -6,7 +6,7 @@ Version: **1.21.4** | Loader: **Fabric**
 A lightweight and high-performance modpack designed for maximum FPS.  
 It includes only useful optimization mods + resource packs that turn the world into a Hatsune Miku style.
 Creator in Minecraft: _ kurvobober _
-
+License: [MIT](https://github.com/vovagosko1-afk/Miku-FPS-modpack/blob/main/license.txt)
 ---
 
 ### Features
